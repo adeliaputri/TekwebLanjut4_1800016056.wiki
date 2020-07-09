@@ -73,10 +73,31 @@ Pastikan Laptop Memiliki :
 
 19. Penambahan codingan pada models/model_login.php agar dapat memasukkan data yang telah dimasukkan dengan database. Sehingga Ketika data berhasil di submit akan terhubung ke halaman selanjutnya
 
+codinganya 
+-     $this->session->set_userdata($sess);
+      redirect('welcome');
+
+gambar
 
 20. Percobaan memasukkan password dan username. Masukkan Username dan password seperti yang tertera pada data di database bawah ini. 
 
 
-- Ketika berhasil akan terarah ke halaman welcome.php seperti pada codingan diatas apabila berhasil atau bernilai trus maka akan redirect ke halaman welcome.php
 
-21. 
+Ketika berhasil akan terarah ke halaman welcome.php seperti pada codingan diatas apabila berhasil atau bernilai trus maka akan redirect ke halaman welcome.php
+
+21. Tambahkan code
+   <?php $info = $this->session->flashdata('info');
+   if (!empty($info))
+   {
+  echo $info; }
+   ?>
+ pada view/login_view.php seperti pada gambar dibawah ini , bertujuan memberikan info kosong ketika kita tidak memasukkan username atau password
+
+Membuat Warning Ketika Terjadi Kesalahan Input Username atau password
+ 
+     $this->session->set_flashdata('info','Maaf Username dan password Anda 
+     Salah!');
+     redirect('login');
+
+codinga diatas dapat kita gunakana sebagai warning/ peringatan jika username atau password yang dimasukkan tidak sama dengan yang ada di database. 
+contohnya warningnya lihat pada gambar dibawah ini.
