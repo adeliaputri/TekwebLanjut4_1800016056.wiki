@@ -134,7 +134,7 @@ terletak pada baris ke 61 agar dapat menghubungkan dengan database yang dibuat.
 
 ### Redirect -> kondisi yang akan mengarahkan user yang berhasil login dan yang gagal login
 
-19. Penambahan codingan pada models/model_login.php agar dapat memasukkan data yang telah dimasukkan dengan database. Sehingga Ketika data berhasil di submit akan terhubung ke halaman selanjutnya
+20. Penambahan codingan pada models/model_login.php agar dapat memasukkan data yang telah dimasukkan dengan database. Sehingga Ketika data berhasil di submit akan terhubung ke halaman selanjutnya
 
 codinganya 
 
@@ -144,7 +144,7 @@ codinganya
 
 ![23](https://user-images.githubusercontent.com/62319506/87072195-9796dd00-c245-11ea-9d2c-5ec91c700344.jpg)
 
-20. Percobaan memasukkan password dan username. Masukkan Username dan password seperti yang tertera pada data di database bawah ini. 
+21. Percobaan memasukkan password dan username. Masukkan Username dan password seperti yang tertera pada data di database bawah ini. 
 
 ![24](https://user-images.githubusercontent.com/62319506/87072204-9960a080-c245-11ea-8695-10384bee197f.jpg)
 
@@ -161,7 +161,7 @@ Codingannya :
 
 ![29](https://user-images.githubusercontent.com/62319506/87072238-a7aebc80-c245-11ea-9878-f2d801a38810.jpg)
 
-21. Tambahkan code
+22. Tambahkan code
    `<?php $info = $this->session->flashdata('info');`
    `if (!empty($info))`
    `{`
@@ -181,7 +181,7 @@ Codingannya :
      Salah!');
      redirect('login');
 
-codingan diatas dapat kita gunakana sebagai warning/ peringatan jika username atau password yang dimasukkan tidak sama dengan yang ada di database. 
+Codingan diatas dapat kita gunakana sebagai warning/ peringatan jika username atau password yang dimasukkan tidak sama dengan yang ada di database. 
 contohnya warningnya lihat pada gambar dibawah ini.
 
 ![31](https://user-images.githubusercontent.com/62319506/87072247-aa111680-c245-11ea-8390-6a9950b2b793.jpg)
