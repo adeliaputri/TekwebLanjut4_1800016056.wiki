@@ -50,3 +50,33 @@ Pastikan Laptop Memiliki :
 
 9. Ketika default-controllernya telah diubah ke login.php
 
+### Menambahkan Template dengan menggunakan Bootstrap untuk memperbagus tampilan Form Login yang dibuat. 
+10. Download terlebih dahulu template bootstrap. Sebelumnya Buat folder baru dengan Nama assets . Kemudian Masukkan File dari bootstrap ke dalam folder assets tersebut.
+
+11. Menambahkan 'url' pada folder **config/autoload.php** agar form login yang kita dpat di bootstrap dapat terpanggil. lihat pada gambar dibawah ini pada baris ke-92
+
+12. Menambahkan codingan pada $autoload[‘libraries’] = array(‘database’,'session') pada folder **config/autoload.php** pada baris ke 61 agar dapat menghubungkan dengan database yang dibuat.
+
+13. Lakukan Konfigurasi database. Buka file database.php di dalam folder application/config pada folder project CI. Hanya memastikan saja, konfigurasi database nya sudah benar. Cari bagian hostname dan isi dengan “localhost“, username di isi dengan “root“, password biarkan kosong, database di isi dengan nama database. lihat pada gambar dibawah ini.
+
+14. Copy paste index.html yang kita dapat dari mendowload bootstrap ke file login_view.php hal tersebut bertujuan untuk menampilkan dari bootstrap yang telah didownload. Kemudian tambahankan assets/ pada setiap awal  pemanggilan href atau href="assets.....">. Agar file tersebut terdeteksi. 
+
+15. Berikut adalah tampilan dari form loginnya.
+
+16. Penambahan codingan pada controllers/login.php di baris 13-15 ini berfungsi untuk menghubungkan dengan database dengan metode post. 
+
+17. Buatlah Database dan isikan sesuai dengan kebutuhan. lihat contohnya pada gambar dibawah ini.
+
+17. Menghubungkan dengan databases yang telah dibuat pada config-databases.php
+
+18. Kemudian Tambah Fungsi action pada view/login_view.php agar button submit dapat berfungsi denga database yang di koneksikan. lihat pada gambar dibawah ini.
+
+19. Penambahan codingan pada models/model_login.php agar dapat memasukkan data yang telah dimasukkan dengan database. Sehingga Ketika data berhasil di submit akan terhubung ke halaman selanjutnya
+
+
+20. Percobaan memasukkan password dan username. Masukkan Username dan password seperti yang tertera pada data di database bawah ini. 
+
+
+- Ketika berhasil akan terarah ke halaman welcome.php seperti pada codingan diatas apabila berhasil atau bernilai trus maka akan redirect ke halaman welcome.php
+
+21. 
