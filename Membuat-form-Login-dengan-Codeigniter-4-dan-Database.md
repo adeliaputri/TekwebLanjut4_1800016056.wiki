@@ -33,25 +33,6 @@ Pastikan Laptop Memiliki :
 
 
 
-
-
-
-![22](https://user-images.githubusercontent.com/62319506/87072190-9665b000-c245-11ea-9d9e-3dfb38959059.jpg)
-![23](https://user-images.githubusercontent.com/62319506/87072195-9796dd00-c245-11ea-9d2c-5ec91c700344.jpg)
-![24](https://user-images.githubusercontent.com/62319506/87072204-9960a080-c245-11ea-8695-10384bee197f.jpg)
-![25](https://user-images.githubusercontent.com/62319506/87072211-9bc2fa80-c245-11ea-876c-11e8697f3d4b.jpg)
-![26](https://user-images.githubusercontent.com/62319506/87072213-9cf42780-c245-11ea-8982-629af116a617.jpg)
-![27](https://user-images.githubusercontent.com/62319506/87072217-9e255480-c245-11ea-9938-5b02124fec09.jpg)
-![27_LI](https://user-images.githubusercontent.com/62319506/87072224-9fef1800-c245-11ea-9ab1-0ff556e51087.jpg)
-![28](https://user-images.githubusercontent.com/62319506/87072234-a67d8f80-c245-11ea-9307-f10964243e67.jpg)
-![29](https://user-images.githubusercontent.com/62319506/87072238-a7aebc80-c245-11ea-9878-f2d801a38810.jpg)
-![30](https://user-images.githubusercontent.com/62319506/87072240-a8dfe980-c245-11ea-8ab4-284e0fd55869.jpg)
-![31](https://user-images.githubusercontent.com/62319506/87072247-aa111680-c245-11ea-8390-6a9950b2b793.jpg)
-![32](https://user-images.githubusercontent.com/62319506/87072249-ab424380-c245-11ea-80d6-60885425b5d1.jpg)
-![33](https://user-images.githubusercontent.com/62319506/87072254-ac737080-c245-11ea-8f1f-28c88ecbc5fa.jpg)
-![34](https://user-images.githubusercontent.com/62319506/87072259-ada49d80-c245-11ea-9f82-123bf22a9a26.jpg)
-![35](https://user-images.githubusercontent.com/62319506/87072264-aed5ca80-c245-11ea-8428-36dcb8f0f873.jpg)
-
 ![2](https://user-images.githubusercontent.com/62319506/87072276-b1d0bb00-c245-11ea-819f-549444d8dba3.jpg)
 
 
@@ -118,11 +99,18 @@ ubahlah codingan menjadi gambar dibawah ini
 
 16. Penambahan codingan pada controllers/login.php di baris 13-15 ini berfungsi untuk menghubungkan dengan database dengan metode post. 
 
+
+![18](https://user-images.githubusercontent.com/62319506/87073814-2c023f00-c248-11ea-8d9d-406b07cc2034.jpg)
+
 17. Buatlah Database dan isikan sesuai dengan kebutuhan. lihat contohnya pada gambar dibawah ini.
+![24](https://user-images.githubusercontent.com/62319506/87072204-9960a080-c245-11ea-8695-10384bee197f.jpg)
 
-17. Menghubungkan dengan databases yang telah dibuat pada config-databases.php
+18. Menghubungkan dengan databases yang telah dibuat pada config/databases.php
+![19](https://user-images.githubusercontent.com/62319506/87073819-2d336c00-c248-11ea-9ac1-02a2910b3efb.jpg)
 
-18. Kemudian Tambah Fungsi action pada view/login_view.php agar button submit dapat berfungsi denga database yang di koneksikan. lihat pada gambar dibawah ini.
+19. Kemudian Tambah Fungsi action pada view/login_view.php agar button submit dapat berfungsi denga database yang di koneksikan. lihat pada gambar dibawah ini.
+![22](https://user-images.githubusercontent.com/62319506/87072190-9665b000-c245-11ea-9d9e-3dfb38959059.jpg)
+
 
 19. Penambahan codingan pada models/model_login.php agar dapat memasukkan data yang telah dimasukkan dengan database. Sehingga Ketika data berhasil di submit akan terhubung ke halaman selanjutnya
 
@@ -131,12 +119,22 @@ codinganya
       redirect('welcome');
 
 gambar
+![23](https://user-images.githubusercontent.com/62319506/87072195-9796dd00-c245-11ea-9d2c-5ec91c700344.jpg)
 
 20. Percobaan memasukkan password dan username. Masukkan Username dan password seperti yang tertera pada data di database bawah ini. 
+![24](https://user-images.githubusercontent.com/62319506/87072204-9960a080-c245-11ea-8695-10384bee197f.jpg)
 
+![25](https://user-images.githubusercontent.com/62319506/87072211-9bc2fa80-c245-11ea-876c-11e8697f3d4b.jpg)
+
+![26](https://user-images.githubusercontent.com/62319506/87072213-9cf42780-c245-11ea-8982-629af116a617.jpg)
+
+![27](https://user-images.githubusercontent.com/62319506/87072217-9e255480-c245-11ea-9938-5b02124fec09.jpg)
 
 
 Ketika berhasil akan terarah ke halaman welcome.php seperti pada codingan diatas apabila berhasil atau bernilai trus maka akan redirect ke halaman welcome.php
+
+![28](https://user-images.githubusercontent.com/62319506/87072234-a67d8f80-c245-11ea-9307-f10964243e67.jpg)
+![29](https://user-images.githubusercontent.com/62319506/87072238-a7aebc80-c245-11ea-9878-f2d801a38810.jpg)
 
 21. Tambahkan code
    <?php $info = $this->session->flashdata('info');
@@ -144,13 +142,49 @@ Ketika berhasil akan terarah ke halaman welcome.php seperti pada codingan diatas
    {
   echo $info; }
    ?>
- pada view/login_view.php seperti pada gambar dibawah ini , bertujuan memberikan info kosong ketika kita tidak memasukkan username atau password
 
-Membuat Warning Ketika Terjadi Kesalahan Input Username atau password
+ pada view/login_view.php seperti pada gambar dibawah ini , bertujuan memberikan info kosong ketika kita tidak memasukkan username atau password
+![27_LI](https://user-images.githubusercontent.com/62319506/87072224-9fef1800-c245-11ea-9ab1-0ff556e51087.jpg)
+![30](https://user-images.githubusercontent.com/62319506/87072240-a8dfe980-c245-11ea-8ab4-284e0fd55869.jpg)
+
+
+
+### Membuat Warning Ketika Terjadi Kesalahan Input Username atau password
  
-     $this->session->set_flashdata('info','Maaf Username dan password Anda 
+ -   $this->session->set_flashdata('info','Maaf Username dan password Anda 
      Salah!');
      redirect('login');
 
-codinga diatas dapat kita gunakana sebagai warning/ peringatan jika username atau password yang dimasukkan tidak sama dengan yang ada di database. 
+codingan diatas dapat kita gunakana sebagai warning/ peringatan jika username atau password yang dimasukkan tidak sama dengan yang ada di database. 
 contohnya warningnya lihat pada gambar dibawah ini.
+![31](https://user-images.githubusercontent.com/62319506/87072247-aa111680-c245-11ea-8390-6a9950b2b793.jpg)
+
+Berikut adalah hasil Dari codingan akhir dari 
+- Model_login.php
+![32](https://user-images.githubusercontent.com/62319506/87072249-ab424380-c245-11ea-80d6-60885425b5d1.jpg)
+
+Welcome.php
+syntax dibawah ini bertindak jika berhasil login maka halaman akan terarah ke file welcome_message.php
+public function index()
+	{
+		$this->load->model('model_login');
+		$this->model_login->keamanan();
+		$this->load->view('welcome_message');
+	}
+
+![33](https://user-images.githubusercontent.com/62319506/87072254-ac737080-c245-11ea-8f1f-28c88ecbc5fa.jpg)
+Halaman dari Welcome_message.php
+![28](https://user-images.githubusercontent.com/62319506/87072234-a67d8f80-c245-11ea-9307-f10964243e67.jpg)
+
+Login.php
+![34](https://user-images.githubusercontent.com/62319506/87072259-ada49d80-c245-11ea-9f82-123bf22a9a26.jpg)
+ 
+Kesimpulan :
+- Dalam project ini yang paling tersulit ketika melakukan konfigurasi dengan database dan memberikan alert atau peringatan ketika terjadi kesalahan penginputan
+
+Berikut refrensi dari pembuatan login form
+- https://www.youtube.com/watch?v=uuCIp1nqQSk&t=197s
+- https://www.youtube.com/watch?v=Jdd75Tm-Vh4&t=9s
+- https://www.youtube.com/watch?v=CEv8z_DeVQ8&t=196s
+
+
