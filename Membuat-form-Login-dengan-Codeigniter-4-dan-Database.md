@@ -32,11 +32,6 @@ Pastikan Laptop Memiliki :
 4. Download Codeigniter 4 atau kunjungi website https://codeigniter.com/download
 
 
-
-![2](https://user-images.githubusercontent.com/62319506/87072276-b1d0bb00-c245-11ea-819f-549444d8dba3.jpg)
-
-
-
 ### Langkah-langkah sebagai berikut : 
 Mengatur Konfigurasi dan Membuat file baru yang diperlukan
 1. Masukkan Codeigniter yang telah di download pada folder xampp-htdocs, kemudian simpan dengan nama sesuai keinginan
@@ -186,5 +181,5 @@ Berikut refrensi dari pembuatan login form
 - https://www.youtube.com/watch?v=uuCIp1nqQSk&t=197s
 - https://www.youtube.com/watch?v=Jdd75Tm-Vh4&t=9s
 - https://www.youtube.com/watch?v=CEv8z_DeVQ8&t=196s
-
+- https://www.youtube.com/watch?v=zHLoGth5Ws4
 
