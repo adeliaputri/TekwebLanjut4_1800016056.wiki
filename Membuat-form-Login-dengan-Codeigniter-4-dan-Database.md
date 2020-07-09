@@ -38,8 +38,8 @@ Pastikan Laptop Memiliki :
 4. Download Codeigniter 4 atau kunjungi website https://codeigniter.com/download
 
 
-### Langkah-langkah sebagai berikut : 
-`Mengatur Konfigurasi dan Membuat file baru yang diperlukan`
+## Langkah-langkah sebagai berikut : 
+###`Mengatur Konfigurasi dan Membuat file baru yang diperlukan`
 1. Masukkan Codeigniter yang telah di download pada folder xampp-htdocs, kemudian simpan dengan nama sesuai keinginan
 
 ![5](https://user-images.githubusercontent.com/62319506/87072285-b4cbab80-c245-11ea-9936-be973feb6f97.jpg)
@@ -82,10 +82,9 @@ ubahlah codingan menjadi gambar dibawah ini
 
 9. Ketika default-controllernya telah diubah ke **login.php**
 
-![11](https://user-images.githubusercontent.com/62319506/87072316-bac18c80-c245-11ea-90c4-727445022c72.jpg
+![11](https://user-images.githubusercontent.com/62319506/87077883-fceecc00-c24d-11ea-8236-74b3f96197c4.jpg)
 
-
-`Menambahkan Template dengan menggunakan Bootstrap untuk memperbagus tampilan Form Login yang dibuat. `
+### `Menambahkan Template dengan menggunakan Bootstrap untuk memperbagus tampilan Form Login yang dibuat. `
 
 10. Download terlebih dahulu template bootstrap. Sebelumnya Buat folder baru dengan Nama **assets** . Kemudian Masukkan File dari bootstrap ke dalam folder assets tersebut.
 
@@ -138,6 +137,7 @@ terletak pada baris ke 61 agar dapat menghubungkan dengan database yang dibuat.
 19. Penambahan codingan pada models/model_login.php agar dapat memasukkan data yang telah dimasukkan dengan database. Sehingga Ketika data berhasil di submit akan terhubung ke halaman selanjutnya
 
 codinganya 
+
 -     $this->session->set_userdata($sess);
       redirect('welcome');
 
@@ -150,30 +150,29 @@ codinganya
 
 ![25](https://user-images.githubusercontent.com/62319506/87072211-9bc2fa80-c245-11ea-876c-11e8697f3d4b.jpg)
 
-![26](https://user-images.githubusercontent.com/62319506/87072213-9cf42780-c245-11ea-8982-629af116a617.jpg)
+Codingannya : 
 
-![27](https://user-images.githubusercontent.com/62319506/87072217-9e255480-c245-11ea-9938-5b02124fec09.jpg)
+[27](https://user-images.githubusercontent.com/62319506/87072217-9e255480-c245-11ea-9938-5b02124fec09.jpg)
 
 
-Ketika berhasil akan terarah ke halaman welcome.php seperti pada codingan diatas apabila berhasil atau bernilai trus maka akan redirect ke halaman welcome.php
+- Ketika berhasil akan terarah ke halaman welcome.php seperti pada codingan diatas apabila berhasil atau bernilai trus maka akan redirect ke halaman welcome.php
 
 ![28](https://user-images.githubusercontent.com/62319506/87072234-a67d8f80-c245-11ea-9307-f10964243e67.jpg)
 
 ![29](https://user-images.githubusercontent.com/62319506/87072238-a7aebc80-c245-11ea-9878-f2d801a38810.jpg)
 
 21. Tambahkan code
-   <?php $info = $this->session->flashdata('info');
-   if (!empty($info))
-   {
-  echo $info; }
-   ?>
+   `<?php $info = $this->session->flashdata('info');`
+   `if (!empty($info))`
+   `{`
+  `echo $info; }`
+   `?>`
 
  pada view/login_view.php seperti pada gambar dibawah ini , bertujuan memberikan info kosong ketika kita tidak memasukkan username atau password
 
 ![27_LI](https://user-images.githubusercontent.com/62319506/87072224-9fef1800-c245-11ea-9ab1-0ff556e51087.jpg)
 
 ![30](https://user-images.githubusercontent.com/62319506/87072240-a8dfe980-c245-11ea-8ab4-284e0fd55869.jpg)
-
 
 
 ### Membuat Warning Ketika Terjadi Kesalahan Input Username atau password
@@ -189,9 +188,10 @@ contohnya warningnya lihat pada gambar dibawah ini.
 
 Berikut adalah hasil Dari codingan akhir dari 
 - Model_login.php
+
 ![32](https://user-images.githubusercontent.com/62319506/87072249-ab424380-c245-11ea-80d6-60885425b5d1.jpg)
 
-Welcome.php
+- Welcome.php
 syntax dibawah ini bertindak jika berhasil login maka halaman akan terarah ke file welcome_message.php
 public function index()
 	{
@@ -201,11 +201,13 @@ public function index()
 	}
 
 ![33](https://user-images.githubusercontent.com/62319506/87072254-ac737080-c245-11ea-8f1f-28c88ecbc5fa.jpg)
+
 Halaman dari Welcome_message.php
 
 ![28](https://user-images.githubusercontent.com/62319506/87072234-a67d8f80-c245-11ea-9307-f10964243e67.jpg)
 
 Login.php
+
 ![34](https://user-images.githubusercontent.com/62319506/87072259-ada49d80-c245-11ea-9f82-123bf22a9a26.jpg)
  
 Kesimpulan :
