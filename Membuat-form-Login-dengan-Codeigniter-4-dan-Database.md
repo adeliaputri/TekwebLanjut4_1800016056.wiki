@@ -152,8 +152,7 @@ codinganya
 
 Codingannya : 
 
-[27](https://user-images.githubusercontent.com/62319506/87072217-9e255480-c245-11ea-9938-5b02124fec09.jpg)
-
+![27](https://user-images.githubusercontent.com/62319506/87072217-9e255480-c245-11ea-9938-5b02124fec09.jpg)
 
 - Ketika berhasil akan terarah ke halaman welcome.php seperti pada codingan diatas apabila berhasil atau bernilai trus maka akan redirect ke halaman welcome.php
 
@@ -204,7 +203,7 @@ public function index()
 
 Halaman dari Welcome_message.php
 
-![28](https://user-images.githubusercontent.com/62319506/87072234-a67d8f80-c245-11ea-9307-f10964243e67.jpg)
+![28](https://user-images.githubusercontent.com/62319506/87079381-26a8f280-c250-11ea-8e9e-96c5d4a914b1.jpg)
 
 Login.php
 
